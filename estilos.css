@@ -1,0 +1,209 @@
+ ESTILOS GENERALES
+========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f7ff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   ENCABEZADO Y MENÚ
+========================================== */
+.encabezado {
+    background-color: #006064;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+}
+
+nav {
+    background-color: #00796b;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.menu li {
+    padding: 14px 25px;
+}
+
+.menu li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    transition: all 0.3s ease;
+}
+
+.menu li a:hover, .menu li a.activo {
+    color: #80deea;
+    border-bottom: 3px solid #e0f7fa;
+    padding-bottom: 5px;
+}
+
+/* ==========================================
+   IMAGEN DE FONDO PRINCIPAL
+========================================== */
+.fondo-inicio {
+    background-image: url('https://images.unsplash.com/photo-1510936111840-551d11248018?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 85vh; /* Adaptativo al dispositivo */
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+.texto-bienvenida h2 {
+    font-size: clamp(24px, 5vw, 42px);
+    margin-bottom: 10px;
+}
+
+.texto-bienvenida p {
+    font-size: clamp(16px, 3vw, 20px);
+}
+
+/* ==========================================
+   SECCIONES Y CONTENIDO
+========================================== */
+.seccion {
+    padding: 30px 10%;
+}
+
+.contenido-cuadro {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.contenido-cuadro h2, .contenido-cuadro h3 {
+    color: #006064;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #006064;
+    padding-bottom: 5px;
+}
+
+.imagen-tema {
+    width: 100%;
+    max-width: 450px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* ==========================================
+   BOTONES
+========================================== */
+.centrar-boton {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #006064;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #003366;
+}
+
+.boton-secundario {
+    background-color: #6c757d;
+}
+
+.boton-secundario:hover {
+    background-color: #343a40;
+}
+
+/* ==========================================
+   TABLAS DE SEMESTRES
+========================================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #006064;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #006064;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #e0f7fa;
+}
+
+tr:hover {
+    background-color: #e0edff;
+}
+
+.semestre h3 {
+    text-align: center;
+    font-size: 1.4rem;
+    color: #004d40;
+}
+
+/* ==========================================
+   PIE DE PÁGINA
+========================================== */
+footer {
+    background-color: #006064;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #66b2ff;
+    text-decoration: none;
+}
+
